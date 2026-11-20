@@ -3,3 +3,5 @@ DOMAIN-SUFFIX,cn-acs.m.cainiao.com
 DOMAIN-SUFFIX,netflow-mtop.cainiao.com
 #URL-REGEX,^https\:\/\/guide-acs\.m\.taobao.com\/gw\/mtop\.cainiao
 DOMAIN-SUFFIX,msmp.abchina.com.cn
+#小柠檬音乐
+DOMAIN,soor6vup.wishwish123.com
