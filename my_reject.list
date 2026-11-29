@@ -1,7 +1,8 @@
 DOMAIN-SUFFIX,nbcps-mtop.cainiao.com
 DOMAIN-SUFFIX,cn-acs.m.cainiao.com
 DOMAIN-SUFFIX,netflow-mtop.cainiao.com
-#URL-REGEX,^https\:\/\/guide-acs\.m\.taobao.com\/gw\/mtop\.cainiao
+#智图识字去升级弹窗
+URL-REGEX,http://198.16.39.44:27264/myk.php/v6/version
 DOMAIN-SUFFIX,msmp.abchina.com.cn
 #小柠檬音乐
 DOMAIN,soor6vup.wishwish123.com
